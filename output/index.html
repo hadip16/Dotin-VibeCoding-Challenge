@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>گزارش تسویه کارت</title>
+  <style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f5f4; color: #172f2a; font: 16px/1.65 system-ui, sans-serif; }
+main { width: min(100% - 2rem, 72rem); margin: 2rem auto; }
+header { background: #103c32; color: #fff; padding: 1.5rem 2rem; border-radius: 1rem; }
+h1, h2, p { margin: 0; }
+header p { color: #d3ebe1; }
+section { margin-block: 1.25rem; }
+h2 { font-size: 1.2rem; margin-block-end: .6rem; }
+dl, ul { list-style: none; padding: 0; margin: 0; }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; }
+.summary div, .panel, .notice { background: #fff; border: 1px solid #d6e1de; border-radius: .75rem; }
+.summary div, .notice { padding: .8rem 1rem; }
+.summary dt { color: #405c53; }
+dd { margin: 0; font-size: 1.3rem; font-weight: 700; }
+.panel { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+th, td { padding: .65rem 1rem; text-align: start; border-block-end: 1px solid #e1e9e6; }
+thead { background: #e4efea; }
+tbody tr:last-child > * { border-block-end: 0; }
+bdi { font-variant-numeric: tabular-nums; }
+.id { font-family: ui-monospace, monospace; }
+.counts { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-end: .7rem; }
+.counts li { padding: .2rem .65rem; background: #f8e9de; color: #67341f; border-radius: .5rem; }
+.rejected li { display: flex; flex-wrap: wrap; gap: .15rem 1rem; padding: .55rem 1rem; }
+.rejected li + li { border-block-start: 1px solid #e1e9e6; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>گزارش تسویه کارت</h1>
+    <p>مبلغ‌ها به تومان</p>
+  </header>
+  <section aria-labelledby="summary-heading">
+    <h2 id="summary-heading">خلاصه تسویه</h2>
+    <dl class="summary"><div><dt>کارمزد جمع‌شده</dt><dd data-k="fees.collected" data-v="5500">۵٬۵۰۰</dd></div>
+<div><dt>شارژ</dt><dd data-k="totals.topup" data-v="400000">۴۰۰٬۰۰۰</dd></div>
+<div><dt>خرید</dt><dd data-k="totals.purchase" data-v="460000">۴۶۰٬۰۰۰</dd></div>
+<div><dt>استرداد</dt><dd data-k="totals.refund" data-v="100000">۱۰۰٬۰۰۰</dd></div>
+<div><dt>تعداد ردشده</dt><dd data-k="rejected.count" data-v="10">۱۰</dd></div></dl>
+  </section>
+  
+  <section aria-labelledby="accounts-heading">
+    <h2 id="accounts-heading">حساب‌ها</h2>
+    <div class="panel">
+      <table>
+        <thead><tr>
+          <th scope="col">شناسه حساب</th><th scope="col">موجودی آغازین</th>
+          <th scope="col">تغییر خالص</th><th scope="col">موجودی نهایی</th>
+          <th scope="col">کارمزد پرداختی</th>
+        </tr></thead>
+        <tbody><tr data-account="R-1"><th scope="row"><bdi class="id" dir="ltr">R-1</bdi></th><td><bdi dir="ltr">۱٬۰۰۰٬۰۰۰</bdi></td><td><bdi dir="ltr">−۲۱۳٬۷۰۰</bdi></td><td><bdi dir="ltr">۷۸۶٬۳۰۰</bdi></td><td><bdi dir="ltr">۳٬۷۰۰</bdi></td></tr>
+<tr data-account="R-2"><th scope="row"><bdi class="id" dir="ltr">R-2</bdi></th><td><bdi dir="ltr">۵۰٬۰۰۰</bdi></td><td><bdi dir="ltr">۰</bdi></td><td><bdi dir="ltr">۵۰٬۰۰۰</bdi></td><td><bdi dir="ltr">۰</bdi></td></tr>
+<tr data-account="R-3"><th scope="row"><bdi class="id" dir="ltr">R-3</bdi></th><td><bdi dir="ltr">۰</bdi></td><td><bdi dir="ltr">۲۴۸٬۲۰۰</bdi></td><td><bdi dir="ltr">۲۴۸٬۲۰۰</bdi></td><td><bdi dir="ltr">۱٬۸۰۰</bdi></td></tr></tbody>
+      </table>
+    </div>
+  </section>
+  <section aria-labelledby="rejected-heading">
+    <h2 id="rejected-heading">تراکنش‌های ردشده</h2>
+    <ul class="counts"><li>تکراری <bdi data-k="reason.duplicate" data-v="1">۱</bdi></li>
+<li>موجودی ناکافی <bdi data-k="reason.insufficient_funds" data-v="1">۱</bdi></li>
+<li>حساب ناشناس <bdi data-k="reason.unknown_account" data-v="1">۱</bdi></li>
+<li>مبلغ نامعتبر <bdi data-k="reason.invalid_amount" data-v="2">۲</bdi></li>
+<li>تعارض شناسه <bdi data-k="reason.conflict" data-v="1">۱</bdi></li>
+<li>خرید مرجع نامعتبر <bdi data-k="reason.unknown_original" data-v="1">۱</bdi></li>
+<li>بیشتر از مانده خرید <bdi data-k="reason.refund_exceeds" data-v="1">۱</bdi></li>
+<li>خارج از مهلت <bdi data-k="reason.out_of_window" data-v="2">۲</bdi></li></ul><ul class="panel rejected"><li><bdi class="id" dir="ltr">K-02</bdi><span>تکراری</span></li>
+<li><bdi class="id" dir="ltr">K-03</bdi><span>موجودی ناکافی</span></li>
+<li><bdi class="id" dir="ltr">K-04</bdi><span>حساب ناشناس</span></li>
+<li><bdi class="id" dir="ltr">K-05</bdi><span>مبلغ نامعتبر</span></li>
+<li><bdi class="id" dir="ltr">K-06</bdi><span>مبلغ نامعتبر</span></li>
+<li><bdi class="id" dir="ltr">K-01</bdi><span>تعارض شناسه</span></li>
+<li><bdi class="id" dir="ltr">K-07</bdi><span>خرید مرجع نامعتبر</span></li>
+<li><bdi class="id" dir="ltr">K-09</bdi><span>بیشتر از مانده خرید</span></li>
+<li><bdi class="id" dir="ltr">K-11</bdi><span>خارج از مهلت</span></li>
+<li><bdi class="id" dir="ltr">K-12</bdi><span>خارج از مهلت</span></li></ul>
+  </section>
+</main>
+</body>
+</html>
