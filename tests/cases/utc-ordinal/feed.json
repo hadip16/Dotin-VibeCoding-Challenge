@@ -1,0 +1,80 @@
+{
+  "feeBps": 0,
+  "feeRounding": 10000,
+  "accounts": [
+    {
+      "accountId": "a",
+      "openingBalance": 9
+    },
+    {
+      "accountId": "9",
+      "openingBalance": 8
+    },
+    {
+      "accountId": "B",
+      "openingBalance": 0
+    },
+    {
+      "accountId": "10",
+      "openingBalance": 0
+    }
+  ],
+  "txs": [
+    {
+      "txId": "a-1",
+      "type": "topup",
+      "accountId": "10",
+      "amount": 1,
+      "at": "2026-04-02T07:00:00Z"
+    },
+    {
+      "txId": "9",
+      "type": "topup",
+      "accountId": "B",
+      "amount": 5,
+      "at": "2026-04-02T01:00:00-05:00"
+    },
+    {
+      "txId": "UTC-later",
+      "type": "purchase",
+      "accountId": "B",
+      "amount": 3,
+      "at": "2026-04-02T05:45:00Z"
+    },
+    {
+      "txId": "E-9",
+      "type": "topup",
+      "accountId": "10",
+      "amount": 5,
+      "at": "2026-04-02T05:30:00Z"
+    },
+    {
+      "txId": "E-10",
+      "type": "purchase",
+      "accountId": "10",
+      "amount": 5,
+      "at": "2026-04-02T00:30:00-05:00"
+    },
+    {
+      "txId": "UTC",
+      "type": "topup",
+      "accountId": "B",
+      "amount": 3,
+      "at": "2026-04-02T09:00:00+03:30"
+    },
+    {
+      "txId": "10",
+      "type": "purchase",
+      "accountId": "B",
+      "amount": 5,
+      "at": "2026-04-02T06:00:00Z"
+    },
+    {
+      "txId": "B-1",
+      "type": "purchase",
+      "accountId": "10",
+      "amount": 6,
+      "at": "2026-04-02T07:00:00Z"
+    }
+  ]
+}

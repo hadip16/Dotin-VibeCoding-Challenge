@@ -1,0 +1,88 @@
+{
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 0,
+      "balance": 10,
+      "feesPaid": 0
+    }
+  ],
+  "fees": {
+    "collected": 0
+  },
+  "applied": [
+    {
+      "txId": "D",
+      "type": "topup",
+      "amount": 10,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "P",
+      "reason": "insufficient_funds"
+    },
+    {
+      "txId": "D",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "D",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "D",
+      "reason": "conflict"
+    },
+    {
+      "txId": "D",
+      "reason": "conflict"
+    },
+    {
+      "txId": "D",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "P",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "P",
+      "reason": "conflict"
+    },
+    {
+      "txId": "Q",
+      "reason": "invalid_amount"
+    },
+    {
+      "txId": "Q",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "X",
+      "reason": "unknown_account"
+    },
+    {
+      "txId": "X",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "X",
+      "reason": "conflict"
+    },
+    {
+      "txId": "N",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "N",
+      "reason": "conflict"
+    }
+  ],
+  "totals": {
+    "topup": 10,
+    "purchase": 0,
+    "refund": 0
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 152300,
+      "balance": 150001,
+      "feesPaid": 2300
+    },
+    {
+      "accountId": "B",
+      "openingBalance": 152299,
+      "balance": 152299,
+      "feesPaid": 0
+    }
+  ],
+  "fees": {
+    "collected": 2300
+  },
+  "applied": [
+    {
+      "txId": "P",
+      "type": "purchase",
+      "amount": 150000,
+      "fee": 2300
+    },
+    {
+      "txId": "S",
+      "type": "refund",
+      "amount": 1,
+      "fee": 0
+    },
+    {
+      "txId": "SMALL",
+      "type": "refund",
+      "amount": 99999,
+      "fee": 0
+    },
+    {
+      "txId": "T",
+      "type": "topup",
+      "amount": 1,
+      "fee": 0
+    },
+    {
+      "txId": "LATE",
+      "type": "refund",
+      "amount": 50000,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "PRE",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "B",
+      "reason": "insufficient_funds"
+    },
+    {
+      "txId": "F",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-big",
+      "reason": "refund_exceeds"
+    },
+    {
+      "txId": "OTHER",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "REJECTED-P",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "WRONG-TYPE",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "WRONG-TOPUP",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "AFTER",
+      "reason": "refund_exceeds"
+    }
+  ],
+  "totals": {
+    "topup": 1,
+    "purchase": 150000,
+    "refund": 150000
+  }
+}

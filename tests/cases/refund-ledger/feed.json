@@ -1,0 +1,125 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 152300
+    },
+    {
+      "accountId": "B",
+      "openingBalance": 152299
+    }
+  ],
+  "txs": [
+    {
+      "txId": "LATE",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 50000,
+      "at": "2026-11-02T00:00:00Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "PRE",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:00Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "F",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:01Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "P",
+      "type": "purchase",
+      "accountId": "A",
+      "amount": 150000,
+      "at": "2026-04-02T12:00:01Z"
+    },
+    {
+      "txId": "B",
+      "type": "purchase",
+      "accountId": "B",
+      "amount": 150000,
+      "at": "2026-04-02T12:00:01Z"
+    },
+    {
+      "txId": "S",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:01Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "R-big",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 150000,
+      "at": "2026-04-02T12:00:02Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "OTHER",
+      "type": "refund",
+      "accountId": "B",
+      "amount": 1,
+      "at": "2026-04-02T12:00:03Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "REJECTED-P",
+      "type": "refund",
+      "accountId": "B",
+      "amount": 1,
+      "at": "2026-04-02T12:00:04Z",
+      "originalTxId": "B"
+    },
+    {
+      "txId": "SMALL",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 99999,
+      "at": "2026-04-02T12:00:05Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "WRONG-TYPE",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:06Z",
+      "originalTxId": "S"
+    },
+    {
+      "txId": "T",
+      "type": "topup",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:07Z"
+    },
+    {
+      "txId": "WRONG-TOPUP",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:08Z",
+      "originalTxId": "T"
+    },
+    {
+      "txId": "AFTER",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-11-02T00:00:01Z",
+      "originalTxId": "P"
+    }
+  ]
+}

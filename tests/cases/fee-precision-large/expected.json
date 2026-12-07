@@ -1,0 +1,111 @@
+{
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 1000000000,
+      "balance": 2198999849,
+      "feesPaid": 990100
+    }
+  ],
+  "fees": {
+    "collected": 990100
+  },
+  "applied": [
+    {
+      "txId": "T00",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T01",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T02",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T03",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T04",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T05",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T06",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T07",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T08",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T09",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T10",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T11",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "T12",
+      "type": "topup",
+      "amount": 100000000,
+      "fee": 0
+    },
+    {
+      "txId": "L",
+      "type": "purchase",
+      "amount": 100000000,
+      "fee": 990000
+    },
+    {
+      "txId": "S",
+      "type": "purchase",
+      "amount": 10051,
+      "fee": 100
+    }
+  ],
+  "rejected": [],
+  "totals": {
+    "topup": 1300000000,
+    "purchase": 100010051,
+    "refund": 0
+  }
+}

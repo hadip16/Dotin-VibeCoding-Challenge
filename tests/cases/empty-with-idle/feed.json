@@ -1,0 +1,15 @@
+{
+  "feeBps": 1000,
+  "feeRounding": 10000,
+  "accounts": [
+    {
+      "accountId": "idle",
+      "openingBalance": 1000000000
+    },
+    {
+      "accountId": "IDLE",
+      "openingBalance": 0
+    }
+  ],
+  "txs": []
+}

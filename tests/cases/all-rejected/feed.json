@@ -1,0 +1,33 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 0
+    }
+  ],
+  "txs": [
+    {
+      "txId": "T-20",
+      "type": "topup",
+      "accountId": "A",
+      "amount": 0,
+      "at": "2026-04-02T12:00:00Z"
+    },
+    {
+      "txId": "XT-2",
+      "type": "topup",
+      "accountId": "missing",
+      "amount": 0,
+      "at": "2026-04-02T12:00:00Z"
+    },
+    {
+      "txId": "T-2",
+      "type": "purchase",
+      "accountId": "A",
+      "amount": 1,
+      "at": "2026-04-02T12:00:00Z"
+    }
+  ]
+}
