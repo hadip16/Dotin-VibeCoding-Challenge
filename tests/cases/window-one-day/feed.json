@@ -1,0 +1,87 @@
+{
+  "feeBps": 0,
+  "feeRounding": 100,
+  "refundWindowDays": 1,
+  "accounts": [
+    {
+      "accountId": "B",
+      "openingBalance": 0
+    },
+    {
+      "accountId": "A",
+      "openingBalance": 200
+    }
+  ],
+  "txs": [
+    {
+      "txId": "LATE-SMALL",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 10,
+      "at": "2026-04-04T01:00:01+05:00",
+      "originalTxId": "P2"
+    },
+    {
+      "txId": "EDGE",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 70,
+      "at": "2026-04-03T15:00:00-05:00",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "P",
+      "type": "purchase",
+      "accountId": "A",
+      "amount": 100,
+      "at": "2026-04-02T23:30:00+03:30"
+    },
+    {
+      "txId": "P2",
+      "type": "purchase",
+      "accountId": "A",
+      "amount": 50,
+      "at": "2026-04-02T20:00:00Z"
+    },
+    {
+      "txId": "EARLY",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 30,
+      "at": "2026-04-03T00:00:00+03:30",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "BEFORE-EDGE",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 71,
+      "at": "2026-04-03T20:00:00Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "LATE-EXCESS",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 101,
+      "at": "2026-04-03T20:00:01Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "BAD-REFERENCE",
+      "type": "refund",
+      "accountId": "B",
+      "amount": 1,
+      "at": "2026-04-03T20:00:02Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "INVALID",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 0,
+      "at": "2026-04-03T20:00:03Z",
+      "originalTxId": "P"
+    }
+  ]
+}

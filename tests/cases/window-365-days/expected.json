@@ -1,0 +1,38 @@
+{
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 110,
+      "balance": 50,
+      "feesPaid": 10
+    }
+  ],
+  "fees": {
+    "collected": 10
+  },
+  "applied": [
+    {
+      "txId": "P",
+      "type": "purchase",
+      "amount": 100,
+      "fee": 10
+    },
+    {
+      "txId": "EXACT",
+      "type": "refund",
+      "amount": 50,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "PAST",
+      "reason": "out_of_window"
+    }
+  ],
+  "totals": {
+    "topup": 0,
+    "purchase": 100,
+    "refund": 50
+  }
+}

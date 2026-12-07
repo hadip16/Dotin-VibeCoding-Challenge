@@ -1,0 +1,36 @@
+{
+  "feeBps": 1000,
+  "feeRounding": 1,
+  "refundWindowDays": 365,
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 110
+    }
+  ],
+  "txs": [
+    {
+      "txId": "PAST",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 50,
+      "at": "2024-02-29T00:00:01Z",
+      "originalTxId": "P"
+    },
+    {
+      "txId": "P",
+      "type": "purchase",
+      "accountId": "A",
+      "amount": 100,
+      "at": "2023-03-01T00:00:00Z"
+    },
+    {
+      "txId": "EXACT",
+      "type": "refund",
+      "accountId": "A",
+      "amount": 50,
+      "at": "2024-02-28T19:00:00-05:00",
+      "originalTxId": "P"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ REASON_LABELS = {
     "insufficient_funds": "موجودی ناکافی",
     "unknown_original": "خرید مرجع نامعتبر",
     "refund_exceeds": "بیشتر از مانده خرید",
+    "out_of_window": "خارج از مهلت",
 }
 PERSIAN_DIGITS = str.maketrans("0123456789,-", "۰۱۲۳۴۵۶۷۸۹٬−")
 

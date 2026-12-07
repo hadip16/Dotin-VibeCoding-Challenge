@@ -1,0 +1,72 @@
+{
+  "accounts": [
+    {
+      "accountId": "A",
+      "openingBalance": 200,
+      "balance": 150,
+      "feesPaid": 0
+    },
+    {
+      "accountId": "B",
+      "openingBalance": 0,
+      "balance": 0,
+      "feesPaid": 0
+    }
+  ],
+  "fees": {
+    "collected": 0
+  },
+  "applied": [
+    {
+      "txId": "P",
+      "type": "purchase",
+      "amount": 100,
+      "fee": 0
+    },
+    {
+      "txId": "P2",
+      "type": "purchase",
+      "amount": 50,
+      "fee": 0
+    },
+    {
+      "txId": "EARLY",
+      "type": "refund",
+      "amount": 30,
+      "fee": 0
+    },
+    {
+      "txId": "EDGE",
+      "type": "refund",
+      "amount": 70,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "BEFORE-EDGE",
+      "reason": "refund_exceeds"
+    },
+    {
+      "txId": "LATE-EXCESS",
+      "reason": "out_of_window"
+    },
+    {
+      "txId": "LATE-SMALL",
+      "reason": "out_of_window"
+    },
+    {
+      "txId": "BAD-REFERENCE",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "INVALID",
+      "reason": "invalid_amount"
+    }
+  ],
+  "totals": {
+    "topup": 0,
+    "purchase": 150,
+    "refund": 100
+  }
+}
